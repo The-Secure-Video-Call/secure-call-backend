@@ -10,7 +10,7 @@
 # Pinned by version and digest (the multi-platform digest Dependabot proposed in #47; compare with
 # `docker buildx imagetools inspect coturn/coturn:4.18.0`). Dependabot proposes upgrades, and the
 # CI coturn job must pass before one is merged.
-FROM coturn/coturn:4.18.0@sha256:bbefd3e1fdfdc0d58770fe01b581fd8b00d9f3a5580d00acb77cf719a6bc78e3
+FROM coturn/coturn:4.19.2@sha256:ccdbc51e6f072130b0fc9eebda21f8d026d0a25581746c52557e887818011a3f
 
 USER root
 # `setcap -r` if the tool is in the image; otherwise replace the binary with a plain copy (cp does
